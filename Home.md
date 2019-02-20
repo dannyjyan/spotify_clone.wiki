@@ -1,4 +1,5 @@
 Welcome to the spotify_clone wiki!
+
 | name            | data type | details                   |
 |-----------------|-----------|---------------------------|
 | username        | string    | not null, primary key     |
