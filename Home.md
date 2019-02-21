@@ -62,7 +62,7 @@ Welcome to the spotify_clone wiki!
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, foreign key, indexed |
-| playlist_id | integer   | not null, foreign key, indexed |
+| friender_id | integer   | not null, foreign key, indexed |
+| friendee_id | integer   | not null, foreign key, indexed |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
