@@ -1,0 +1,65 @@
+---
+```js
+{
+entities: {
+  users: {
+    1: {
+      id: 1,
+      name: 'Danny',
+      email: 'danny.yan@gmail.com'
+      session_token: '******' 
+      }
+    2: {
+      id: 2,
+      name: 'Katie',
+      email: 'katie@gmail.com'
+      session_token: '******' 
+      }
+  },
+  songs: {
+    1: {
+      id: 1,
+      title: 'Sound of Walking Away',
+      year: '2017'
+      artist_id: 1,
+      album_id: 1,
+    },
+  },
+  artists: {
+    1: {
+      id: 1,
+      name: 'Illenium',
+    }
+  }
+  playlists: {
+    1: {
+      id: 1,
+      name: 'Chill EDM',
+      user_id: '1',
+    }
+  }
+  playlistSongs: {
+    1: {
+      id: 1,
+      song_id: '1',
+      user_id: '1',
+    }
+  }
+  followedPlaylists: {
+    1: {
+      id: 1,
+      user_id: '2',
+      playlist_id: '1',
+    }
+  }
+  friendedUsers: {
+    1: {
+      id: 1,
+      friender_id: '2',
+      friendee_id: '1',
+    }
+  }
+}
+
+```
+---
