@@ -1,5 +1,5 @@
 Welcome to the spotify_clone wiki!
-## Users
+## ``users``
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -9,7 +9,7 @@ Welcome to the spotify_clone wiki!
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-## Songs
+## ``songs``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -19,14 +19,14 @@ Welcome to the spotify_clone wiki!
 | album_id    | integer   | not null, foreign key, indexed |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-## Artists
+## ``artists``
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-## Albums
+## ``albums``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -34,7 +34,7 @@ Welcome to the spotify_clone wiki!
 | artist_id   | integer   | not null, foreign key, indexed |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-## Playlists
+## ``playlists``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -42,7 +42,7 @@ Welcome to the spotify_clone wiki!
 | user_id     | integer   | not null, foreign key, indexed |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-## PlaylistSongs
+## ``playlistSongs``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -50,7 +50,7 @@ Welcome to the spotify_clone wiki!
 | playlist_id | integer   | not null, foreign key, indexed |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-## FollowedPlaylists
+## ``followedPlaylists``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -58,7 +58,7 @@ Welcome to the spotify_clone wiki!
 | playlist_id | integer   | not null, foreign key, indexed |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-## FriendedUsers
+## ``friendedUsers``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
