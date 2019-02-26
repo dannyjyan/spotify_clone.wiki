@@ -1,5 +1,5 @@
 #  MVP List 
-Spoopify, a Spotify Clone, is a music streaming service that allows users to search for songs, create playlists, and follow other users' playlists.
+Lullaby, a Spotify Clone, is a music streaming service that allows users to search for songs, create playlists, and follow other users' playlists.
 ### 1. Hosting on Heroku (2/27) (1 day)
 
 ### 2. New Account Creation (1.5 days) (2/28)
