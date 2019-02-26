@@ -21,6 +21,8 @@ Welcome to the spotify_clone wiki!
 | ``album_id``    | integer   | not null, foreign key, indexed |
 | ``created_at``  | datetime  | not null                       |
 | ``updated_at``  | datetime  | not null                       |
+* ``artist_id`` references ``artists``
+* ``album_id`` references ``albums``
 ## ``artists``
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -28,6 +30,7 @@ Welcome to the spotify_clone wiki!
 | ``name``        | string    | not null, indexed     |
 | ``created_at``  | datetime  | not null              |
 | ``updated_at``  | datetime  | not null              |
+
 ## ``albums``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -36,6 +39,7 @@ Welcome to the spotify_clone wiki!
 | ``artist_id``   | integer   | not null, foreign key, indexed |
 | ``created_at``  | datetime  | not null                       |
 | ``updated_at``  | datetime  | not null                       |
+* ``artist_id`` references ``artists``
 ## ``playlists``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -44,6 +48,7 @@ Welcome to the spotify_clone wiki!
 | ``user_id``     | integer   | not null, foreign key, indexed |
 | ``created_at``  | datetime  | not null                       |
 | ``updated_at``  | datetime  | not null                       |
+* ``user_id`` references ``users``
 ## ``playlistSongs``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -52,6 +57,8 @@ Welcome to the spotify_clone wiki!
 | ``playlist_id`` | integer   | not null, foreign key, indexed |
 | ``created_at``  | datetime  | not null                       |
 | ``updated_at``  | datetime  | not null                       |
+* ``song_id`` references ``songs``
+* ``playlist_id`` references ``playlists``
 ## ``followedPlaylists``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -60,6 +67,9 @@ Welcome to the spotify_clone wiki!
 | ``playlist_id`` | integer   | not null, foreign key, indexed |
 | ``created_at``  | datetime  | not null                       |
 | ``updated_at``  | datetime  | not null                       |
+* ``user_id`` references ``users``
+* ``playlist_id`` references ``playlists``
+*  index on ``[:user_id, :playlist_id], unique: true`` 
 ## ``followedUsers``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -68,3 +78,7 @@ Welcome to the spotify_clone wiki!
 | ``target_id``   | integer   | not null, foreign key, indexed |
 | ``created_at``  | datetime  | not null                       |
 | ``updated_at``  | datetime  | not null                       |
+* ``follower_id`` references ``users``
+* ``target_id`` references ``users``
+* index on ``[:follower_id, :target_id], unique: true`` 
+
