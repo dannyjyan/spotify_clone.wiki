@@ -6,7 +6,7 @@ Lullaby, a Spotify Clone, is a music streaming service that allows users to sear
 + Users can sign up, sign in, log out
 + Users can sign in using a demo site
 ### 3. Song/Playlist CRUD (4 days) (3/4)
-+ Users can create new songs and playlists
++ Users can create new playlists and add songs to them
 ### 4. Search (2 days) (3/5)
 + Users can search site for songs
 + Users can search for playlists
