@@ -12,8 +12,8 @@ Lullaby, a Spotify Clone, is a music streaming service that allows users to sear
 + Users can search for playlists
 ### 5. Continuous play while navigating site (3/7) (2 days)
 + Users can navigate through the site while playing music
-### 6. Following playlists/Friending users (3/8) (1 day) 
-+ Users can follow playlists and friend other users
+### 6. Following playlists/Follow users (3/8) (1 day) 
++ Users can follow playlists other users
 ### 7. Production Readme (0.5 days)
 
 Bonus: Radio (shuffle play)
