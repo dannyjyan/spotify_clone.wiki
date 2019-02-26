@@ -60,11 +60,11 @@ Welcome to the spotify_clone wiki!
 | ``playlist_id`` | integer   | not null, foreign key, indexed |
 | ``created_at``  | datetime  | not null                       |
 | ``updated_at``  | datetime  | not null                       |
-## ``friendedUsers``
+## ``followedUsers``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | ``id``          | integer   | not null, primary key          |
-| ``friender_id`` | integer   | not null, foreign key, indexed |
-| ``friendee_id`` | integer   | not null, foreign key, indexed |
+| ``follower_id`` | integer   | not null, foreign key, indexed |
+| ``target_id``   | integer   | not null, foreign key, indexed |
 | ``created_at``  | datetime  | not null                       |
 | ``updated_at``  | datetime  | not null                       |
