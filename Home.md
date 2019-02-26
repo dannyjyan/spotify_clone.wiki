@@ -1,6 +1,5 @@
-Welcome to the Lullaby wiki!  
-Website: ________
-
+Welcome to the Lullaby/Spotted Fly wiki!  
++ [Website](https://github.com/dannyjyan/spotify_clone/wiki)
 + [MVP list](https://github.com/dannyjyan/spotify_clone/wiki/MVP-list)
 + [Schema](https://github.com/dannyjyan/spotify_clone/wiki/database-schema)
 + [State Shape](https://github.com/dannyjyan/spotify_clone/wiki/State-Shape)
