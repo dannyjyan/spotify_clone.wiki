@@ -1,4 +1,5 @@
-Welcome to the spotify_clone wiki!
+q: "All keys within the values in the state are accessible in the schema?"
+
 ## ``users``
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
