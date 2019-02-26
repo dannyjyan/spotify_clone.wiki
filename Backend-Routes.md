@@ -8,6 +8,7 @@
 
 ### `users`
 + `GET /api/users` - returns relevant users (filtered by `data`/`params` during search)
++ `GET /api/users/:userId` - returns user with corresponding ``:userId`` 
 + `POST /api/users` - sign up
 
 ### `session`
