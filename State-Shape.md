@@ -1,4 +1,6 @@
-question: is it ok to have friendsId, playlistId inside of users (etc)
+# State Shape
+question: is it ok to have friendsId, playlistId inside of users (etc)  
+q: All keys within the values in the state are accessible in the schema?
 ---
 ```js
 {
