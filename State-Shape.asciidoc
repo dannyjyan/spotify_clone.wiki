@@ -60,6 +60,14 @@ entities: {
     }
   }
 }
+session: { 
+}
+errors: { 
+}
+ui: {
+  loading: true/false
+} 
+}
 
 ```
 ---
