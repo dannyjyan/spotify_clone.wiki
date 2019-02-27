@@ -67,7 +67,7 @@
   }
   ui: {
     loading: true/false
-    playlistFormModal: true/false
+    modalActive: true/false
   } 
 }
 
