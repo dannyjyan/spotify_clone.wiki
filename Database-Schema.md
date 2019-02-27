@@ -1,5 +1,4 @@
-q: "img_urls in database?"
-
+# Database Schema
 ## ``users``
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
