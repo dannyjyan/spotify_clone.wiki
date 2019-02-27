@@ -5,7 +5,6 @@
 + `/signup`
   + `SessionForm`
 + `/playlists`
-  + `PlaylistForm`
   + `PlaylistComponent`
 + `/playlists/:playlistId` 
   + `SongComponent`
