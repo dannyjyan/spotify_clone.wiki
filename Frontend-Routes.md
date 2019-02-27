@@ -9,6 +9,8 @@ The following routes will render content between the `NavBar` and the `Footer`
 
 + `/`
   + `Splash`
++ `/browse`
+  + `PlaylistComponent`
 + `/login`
   + `SessionForm`
 + `/signup`
