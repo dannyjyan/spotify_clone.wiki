@@ -60,7 +60,7 @@
     }
   }
   session: { 
-    currentUserId: 2
+    id: 2
   }
   errors: { 
     login: ["Incorrect Username/password"]
