@@ -23,6 +23,9 @@
 | ``updated_at``  | datetime  | not null                       |
 * ``artist_id`` references ``artists``
 * ``album_id`` references ``albums``
+* index on ``:name``
+* index on ``[:album_id, :name], unique: true``
+
 
 ## ``artists``
 | column name | data type | details               |
