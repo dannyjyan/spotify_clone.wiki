@@ -23,6 +23,7 @@
 | ``updated_at``  | datetime  | not null                       |
 * ``artist_id`` references ``artists``
 * ``album_id`` references ``albums``
+
 ## ``artists``
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -30,6 +31,7 @@
 | ``name``        | string    | not null, indexed     |
 | ``created_at``  | datetime  | not null              |
 | ``updated_at``  | datetime  | not null              |
+
 
 ## ``albums``
 | column name | data type | details                        |
@@ -40,6 +42,9 @@
 | ``created_at``  | datetime  | not null                       |
 | ``updated_at``  | datetime  | not null                       |
 * ``artist_id`` references ``artists``
+* index on ``[:artist_id, :name], unique: true``
+
+
 ## ``playlists``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -49,6 +54,8 @@
 | ``created_at``  | datetime  | not null                       |
 | ``updated_at``  | datetime  | not null                       |
 * ``user_id`` references ``users``
+* index on ``[:user_id, :name], unique: true``
+
 ## ``playlistSongs``
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
