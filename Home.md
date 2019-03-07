@@ -1,4 +1,4 @@
-Welcome to the Lullaby wiki!  
+Welcome to the Chillify wiki!  
 + [Website](https://chillify.herokuapp.com/)
 + [MVP list](https://github.com/dannyjyan/spotify_clone/wiki/MVP-list)
 + [Schema](https://github.com/dannyjyan/spotify_clone/wiki/database-schema)
